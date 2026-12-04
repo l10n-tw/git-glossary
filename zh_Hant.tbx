@@ -489,7 +489,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>multi-pack-index</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>多包索引</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">簡稱 MIDX。物件 ID 對應到封裝檔案及檔內偏移量。指令與實際檔名照錄。</note><tig><term>跨封裝檔案索引</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>note</term></tig></langSet>
@@ -1540,7 +1540,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>multi-pack-indexes</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>多包索引</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">multi-pack-index 的複數形式。</note><tig><term>跨封裝檔案索引</term></tig></langSet>
             </termEntry>
             <termEntry id="(verb.)">
                 <langSet xml:lang="en"><tig><term>duplicate</term></tig></langSet>
@@ -1572,7 +1572,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>compaction</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>緻密化</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">與「compression」區分。其特指將相連的跨封裝檔案索引，層化為單一緻密的跨封裝檔案索引之操作。</note><tig><term>緻密化</term></tig></langSet>
                 <note from="translator">與「compression」區分。其特指將相連的多包索引層化為單一緻密的多包索引之操作。</note>
             </termEntry>
             <termEntry>
@@ -1646,6 +1646,30 @@
             <termEntry>
                 <langSet xml:lang="en"><tig><term>pack-index</term></tig></langSet>
                 <langSet xml:lang="zh_Hant"><note from="translator">單一 .pack 的 .idx。物件 ID 對應到檔內的位元組偏移量。</note><tig><term>封裝檔案索引</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>multi-pack bitmap</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">在 MIDX 範圍內記錄物件可達性。</note><tig><term>跨封裝檔案的可達性位圖</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>bitmap index</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">用位圖表示物件可達性。</note><tig><term>位圖索引</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>alternate object store</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">供目前版本庫借用物件的其他儲存區。</note><tig><term>備用物件儲存區</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>info</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>資訊</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>information</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>資訊</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>write</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>寫入</term></tig></langSet>
             </termEntry>
         </body>
     </text>
