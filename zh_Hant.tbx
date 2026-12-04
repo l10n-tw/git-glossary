@@ -428,7 +428,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>config</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>組態</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">名詞，指 Git 的 config file 或 configuration item。</note><tig><term>組態</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>descriptor</term></tig></langSet>
@@ -958,7 +958,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>promisor</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>承諾者</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">單獨說明概念時使用。複合詞採下列專用譯法。</note><tig><term>承諾提供物件的一方</term></tig></langSet>
                 <descrip>https://git-scm.com/docs/partial-clone/2.19.0</descrip>
             </termEntry>
             <termEntry>
@@ -1105,7 +1105,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>config-file</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>組態檔案</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">名詞。config file 採相同譯法。</note><tig><term>組態檔案</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>rename</term></tig></langSet>
@@ -1125,7 +1125,7 @@
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>configuration</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><tig><term>組態</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">名詞。依語境使用組態、組態項目或組態變數。</note><tig><term>組態</term></tig></langSet>
             </termEntry>
             <termEntry>
                 <langSet xml:lang="en"><tig><term>branches</term></tig></langSet>
@@ -1574,6 +1574,70 @@
                 <langSet xml:lang="en"><tig><term>compaction</term></tig></langSet>
                 <langSet xml:lang="zh_Hant"><tig><term>緻密化</term></tig></langSet>
                 <note from="translator">與「compression」區分。其特指將相連的多包索引層化為單一緻密的多包索引之操作。</note>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>configure</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">動詞。</note><tig><term>設定</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>set</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">動詞，限指定值或選項的語境。</note><tig><term>設定</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>not recognized</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">可依句型寫成「無法將 A 辨識為 B」。</note><tig><term>無法辨識</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>pack file</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">同 packfile。網路 packet 仍是「封包」。</note><tig><term>封裝檔案</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>autostash</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>自動貯存</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>promisor remote</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">部分拓製之後，Git 可向此遠端補取所需物件。</note><tig><term>提供缺漏物件的遠端</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>promisor object</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>遠端承諾可提供的物件</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>promisor packfile</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>帶有 .promisor 標記的封裝檔案</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>reachability</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">提交或物件圖語境。</note><tig><term>可達性</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>reachable</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>可達</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>delta compression</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>增量壓縮</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>delta island</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>增量壓縮分組</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>tip</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">限提交圖或分支語境，必要時依指涉補上「提交」或「檔案」。</note><tig><term>末端</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>tip commit</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><note from="translator">在所選提交圖範圍中沒有後續提交。</note><tig><term>末端提交</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>branch tip</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>分支末端</term></tig></langSet>
+            </termEntry>
+            <termEntry>
+                <langSet xml:lang="en"><tig><term>revision range</term></tig></langSet>
+                <langSet xml:lang="zh_Hant"><tig><term>修訂版範圍</term></tig></langSet>
             </termEntry>
         </body>
     </text>
