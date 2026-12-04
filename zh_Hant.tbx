@@ -1647,10 +1647,6 @@
                 <langSet xml:lang="en"><tig><term>pack-index</term></tig></langSet>
                 <langSet xml:lang="zh_Hant"><note from="translator">單一 .pack 的 .idx。物件 ID 對應到檔內的位元組偏移量。</note><tig><term>封裝檔案索引</term></tig></langSet>
             </termEntry>
-            <termEntry id="1">
-                <langSet xml:lang="en"><tig><term>multi-pack-index</term></tig></langSet>
-                <langSet xml:lang="zh_Hant"><note from="translator">簡稱 MIDX。物件 ID 對應到封裝檔案及檔內偏移量。指令與實際檔名照錄。</note><tig><term>跨封裝檔案索引</term></tig></langSet>
-            </termEntry>
         </body>
     </text>
 </martif>
